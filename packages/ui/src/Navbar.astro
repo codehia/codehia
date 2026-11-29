@@ -104,7 +104,7 @@ const { name, siteTitleHref, links, searchOrigins = [] } = Astro.props;
         // merge can never disable this site's own results.
         pagefindInitialized = true;
       } catch (error) {
-        console.error('Failed to initialize Pagefind:', error);
+        // console.error('Failed to initialize Pagefind:', error);
       }
 
       // Merge each subdomain app's index so this hub search spans all apps.
@@ -115,7 +115,7 @@ const { name, siteTitleHref, links, searchOrigins = [] } = Astro.props;
         try {
           await window.pagefind.mergeIndex(`${origin}/pagefind`, { baseUrl: origin });
         } catch (mergeError) {
-          console.error('Failed to merge Pagefind index:', origin, mergeError);
+         // console.error('Failed to merge Pagefind index:', origin, mergeError);
         }
       }
     }

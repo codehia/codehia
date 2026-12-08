@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Soumyaranjan Acharya&#39;s GitHub Stats, Rank: B-</title>
-        <desc id="descId">Total Stars Earned: 4, Total Commits  : 1196, Total PRs: 17, Total Issues: 58, Contributed to (last year): 4</desc>
+        <desc id="descId">Total Stars Earned: 4, Total Commits  : 1198, Total PRs: 18, Total Issues: 59, Contributed to (last year): 4</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 178.3887010717903;
+        stroke-dashoffset: 177.5652713597578;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >17</text>
+      >18</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >58</text>
+      >59</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">

@@ -1,0 +1,4 @@
+# no-transform stops Cloudflare injecting its bot-detection script, which costs
+# Lighthouse Best Practices points. Homepage HTML only: it also disables compression.
+/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform

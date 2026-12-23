@@ -84,18 +84,21 @@ export const articleSchema = (image: SchemaContext['image'], tagsSchema: z.ZodTy
 // Projects schema. Unlike posts, `draft` defaults to FALSE (a project is written
 // to be shown). Body images use Obsidian embeds; OG/banner image is frontmatter.
 export const projectSchema = (image: SchemaContext['image']) =>
-	z.object({
-		title: z.string(),
-		description: z.string(),
-		date: z.coerce.date(),
-		image: image().optional(),
-		link: z.string().url().optional(),
-		draft: z.boolean().optional().default(false),
-		info: z.array(
-			z.object({
-				text: z.string(),
-				icon: iconSchema,
-				link: z.string().url().optional(),
-			})
-		),
-	});
+	z
+		.object({
+			title: z.string(),
+			description: z.string(),
+			date: z.coerce.date(),
+			image: image().optional(),
+			link: z.string().url().optional(),
+			draft: z.boolean().optional().default(false),
+			info: z.array(
+				z.object({
+					text: z.string(),
+					icon: iconSchema,
+					link: z.string().url().optional(),
+				})
+			),
+		})
+		// Missing frontmatter = unpublished draft, not a build error.
+		.or(z.object({ draft: z.literal(true).default(true) }));

@@ -28,7 +28,7 @@ const { Content: About } = await render(about!);
 >
 	<div class="layout-grid-left" slot="left">
 		<Card class="flex-col-card">
-			<ImageGlow quality={100} width={120} height={120} src={ProfilePicture} alt="Picture Loading" loading='eager' />
+    <ImageGlow densities={[1, 2]} quality={100} width={120} height={120} src={ProfilePicture} alt="Picture Loading" loading='eager' />
 			<h2>{name}</h2>
 			<ul class="overview-list">
 				{quickInfo.map((info) => (

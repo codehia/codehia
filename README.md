@@ -8,11 +8,9 @@ I'm a backend developer. Nice to meet you!
 
 ---
 
-<div align="center">
-
-<img src="./profile/stats.svg" height="180" alt="GitHub Stats" />
-<img src="./profile/top-langs.svg" height="180" alt="Top Languages" />
-</div>
+<img align="left" src="./profile/stats.svg" height="180" alt="GitHub Stats" />
+<img align="right" src="./profile/top-langs.svg" height="180" alt="Top Languages" />
+<br clear="all" />
 
 ---
 

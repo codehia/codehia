@@ -10,8 +10,8 @@ I'm a backend developer. Nice to meet you!
 
 <div align="center">
 
-![GitHub Stats](./profile/stats.svg)
-![Top Languages](./profile/top-langs.svg)
+<img src="./profile/stats.svg" height="180" alt="GitHub Stats" />
+<img src="./profile/top-langs.svg" height="180" alt="Top Languages" />
 </div>
 
 ---

@@ -27,7 +27,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&hide_border=true&theme=dark&title_color=8c5cf5&hide=HTML,CSS&langs_count=8&exclude_repo=dg-archive,interviewCakeWebsite&card_width=388
+          options: username=${{ github.repository_owner }}&layout=compact&hide_border=true&theme=dark&title_color=8c5cf5&hide=HTML,CSS&langs_count=8&exclude_repo=dg-archive,interviewCakeWebsite&card_width=388&size_weight=0.5&count_weight=0.5
           path: profile/top-langs.svg
           token: ${{ secrets.GH_PAT }}
 

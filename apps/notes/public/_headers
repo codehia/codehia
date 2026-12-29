@@ -2,3 +2,11 @@
 # cross-origin via mergeIndex.
 /pagefind/*
   Access-Control-Allow-Origin: *
+
+# no-transform stops Cloudflare injecting its bot-detection script, which costs
+# Lighthouse Best Practices points. HTML pages only (their URLs end in `/`): it
+# also disables compression.
+/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/*/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform

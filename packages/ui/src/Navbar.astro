@@ -58,7 +58,7 @@ const { name, siteTitleHref, links, searchOrigins = [] } = Astro.props;
       focusIndex = -1;
     }
 
-    if (e.key === 'ArrowDown') {
+    if (e.key === 'ArrowDown' && results.classList.contains('active')) {
       e.preventDefault();
 
       focusIndex++;
@@ -71,7 +71,7 @@ const { name, siteTitleHref, links, searchOrigins = [] } = Astro.props;
       results[focusIndex]?.focus();
     }
 
-    if (e.key === 'ArrowUp') {
+    if (e.key === 'ArrowUp' && results.classList.contains('active')) {
       e.preventDefault();
 
       focusIndex--;
